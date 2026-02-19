@@ -36,3 +36,4 @@ for file in os.listdir(input_folder):
             pix.save(image_path)
         
         print(f"Done: {file} -> {folder_name}")
+        print("Done")
